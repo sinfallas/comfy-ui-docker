@@ -11,3 +11,14 @@ Get this image on:
 
 ComfyUI git:
 * https://github.com/comfyanonymous/ComfyUI
+
+## Build (parallel via Docker Buildx Bake)
+
+```bash
+# Build and push all 6 GPU variants in parallel
+./build.sh
+
+# Build a specific variant or group locally without pushing
+PUSH=false ./build.sh nvidia --load
+PUSH=false ./build.sh amd-all
+```
