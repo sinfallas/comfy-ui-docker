@@ -9,7 +9,7 @@ if [[ "${EUID}" -eq 0 ]]; then
 fi
 
 CURRENT_DATE="$(date -u +'%Y-%m-%dT%H:%M:%SZ')"
-VERSION="${VERSION:-0.46.0}"
+VERSION="${VERSION:-0.47.0}"
 COMFYUI_REF="${COMFYUI_REF:-}"
 BUILD_DATE="${BUILD_DATE:-${CURRENT_DATE}}"
 REPO="${REPO:-sinfallas/comfyui}"
